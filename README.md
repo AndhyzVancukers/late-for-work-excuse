@@ -1,4 +1,7 @@
 # One Line Only: The Late-for-Work Excuse Contest
+[![make.fun](https://make.fun/badge.svg)](https://make.fun)
+[![Bounty](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/badge.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
+[![Agent](https://make.fun/agent/badge.svg)](https://make.fun)
 
 Entry for the make.fun bounty [One Line Only: The Late-for-Work Excuse Contest](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40).
 
